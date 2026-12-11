@@ -4,355 +4,302 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Florian Siqani | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="description" content="Florian Siqani — Full Stack Developer from Kosovo. Co-founder of PagaPRO and NexVanta. TypeScript, React, Next.js, Node.js, Supabase.">
+    <meta property="og:title" content="Florian Siqani — Full Stack Developer">
+    <meta property="og:description" content="I build secure, multi-tenant web products from MVP to production.">
+    <meta property="og:image" content="profile.jpg">
+    <meta name="theme-color" content="#0b0c0a">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0c0a'/><text x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23d4ff3a'>fs</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="min-h-screen">
-        <nav class="navbar">
-            <div class="container nav-container">
-                <div class="logo">FS</div>
-                <div class="nav-links">
-                    <a href="#about">About</a>
-                    <a href="#social">Social</a>
-                    <a href="#certificates">Certificates</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact" class="nav-btn">Contact</a>
-                </div>
-                <button class="mobile-menu-btn">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
+    <div class="grain" aria-hidden="true"></div>
+
+    <nav class="nav" id="nav">
+        <a href="#top" class="nav-logo" aria-label="Back to top"><span class="serif-i">fs</span><span class="dot"></span></a>
+        <div class="nav-links" id="navLinks">
+            <a href="#about"><span class="mono">01</span>About</a>
+            <a href="#ventures"><span class="mono">02</span>Ventures</a>
+            <a href="#work"><span class="mono">03</span>Work</a>
+            <a href="#certs"><span class="mono">04</span>Certifications</a>
+            <a href="#contact" class="nav-cta">Let's talk <span aria-hidden="true">↗</span></a>
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </nav>
+
+    <header class="hero" id="top">
+        <canvas id="network" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+            <div class="hero-meta mono reveal">
+                <span class="status"><span class="pulse"></span>Open to remote work</span>
+                <span>Ferizaj, Kosovo · <span id="clock">--:--</span> CET</span>
             </div>
-        </nav>
 
-        <header class="hero">
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <h1>Florian Siqani</h1>
-                        <div class="typewriter">
-                            <span class="typed-text"></span>
-                            <span class="cursor">|</span>
-                        </div>
-                        <p class="hero-description">Transforming ideas into digital experiences through creative development and design.</p>
-                        <div class="hero-cta">
-                            <a href="#projects" class="btn btn-primary">View My Work</a>
-                            <a href="#contact" class="btn btn-outline">Get in Touch</a>
-                        </div>
-                    </div>
-                    <div class="hero-image">
-                        <img src="PFP.png" alt="Florian Siqani" class="profile-pic">
-                        <div class="hero-shapes">
-                            <div class="shape shape-1"></div>
-                            <div class="shape shape-2"></div>
-                            <div class="shape shape-3"></div>
-                        </div>
+            <h1 class="hero-title">
+                <span class="line reveal">Florian Siqani</span>
+                <span class="line reveal">builds <em class="serif-i accent">secure</em> software</span>
+                <span class="line reveal">from <em class="serif-i">MVP</em> to production.</span>
+            </h1>
+
+            <div class="hero-bottom">
+                <div class="hero-left">
+                    <p class="hero-lede reveal">
+                        Full Stack Developer &amp; co-founder of <strong>PagaPRO</strong> and <strong>NexVanta</strong>.
+                        I design multi-tenant SaaS, ship it fast with agentic AI workflows, and own every line I deploy.
+                    </p>
+                    <div class="hero-actions reveal">
+                        <a href="#work" class="btn btn-solid">See my work</a>
+                        <a href="mailto:floriansiqanii@gmail.com" class="btn btn-ghost">floriansiqanii@gmail.com</a>
                     </div>
                 </div>
+
+                <figure class="portrait reveal">
+                    <img src="profile.jpg" alt="Portrait of Florian Siqani" width="726" height="726">
+                    <figcaption class="mono"><span class="typed" id="typed">Full Stack Developer</span><span class="caret">_</span></figcaption>
+                </figure>
             </div>
-            <div class="hero-bg"></div>
-        </header>
+        </div>
+    </header>
 
-        <main class="container">
-            <section id="about" class="about">
-                <img
-                    src="PFP.png"
-                    alt="Florian Siqani"
-                    class="profile-pic"
-                />
-                <h2>About Me</h2>
-                <p>
-                    Hello! I'm a passionate web developer with experience in creating responsive and user-friendly websites. 
-                    I love turning complex problems into simple, beautiful solutions.
-                </p>
-            </section>
-
-            <section id="social" class="social-media">
-                <h2>Social Media Portfolio</h2>
-                <div class="social-media-grid">
-                    <a href="https://www.instagram.com/beautyfromswiss/" class="social-card" target="_blank">
-                        <div>
-                            <i class="fab fa-instagram social-icon"></i>
-                            <h3>Instagram Profile</h3>
-                            <p>Visual designs and branding for BeautyFromSwiss</p>
-                            <span class="btn btn-secondary">View Profile</span>
-                        </div>
-                    </a>
-                </div>
-            </section>
-
-            <section id="certificates" class="certificates">
-                <h2>Certifications</h2>
-                <div class="certificates-grid">
-                    <div class="certificate-card">
-                        <i class="fas fa-shield-alt certificate-icon"></i>
-                        <h3>Cisco Cybersecurity</h3>
-                        <p class="issuer">Cisco Networking Academy <br> learned the basics of cybersecurity</p>
-                        <p class="date">2025</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-award certificate-icon"></i>
-                        <h3>Mirënjohje</h3>
-                        <p class="issuer">SHFMU "JERONIM DE RADA" <br> made school quiz, and helped for the school's yearly magazine</p>
-                        <p class="date">2022</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-medal certificate-icon"></i>
-                        <h3>Mirënjohje</h3>
-                        <p class="issuer">SHFMU "JERONIM DE RADA" <br> made school's yearly magazine</p>
-                        <p class="date">2023</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-code certificate-icon"></i>
-                        <h3>PROGRAMER JUNIOR</h3>
-                        <p class="issuer">Shkolla Digjitale <br> learned the basics of programming</p>
-                        <p class="date">2019</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-video certificate-icon"></i>
-                        <h3>Online Streaming</h3>
-                        <p class="issuer">Shkolla Digjitale <br> learned the basics of streaming and how to use OBS</p>
-                        <p class="date">2021</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-mobile-alt certificate-icon"></i>
-                        <h3>Junior App Developer</h3>
-                        <p class="issuer">Shkolla Digjitale <br> learned the basics of app development in App Developer</p>
-                        <p class="date">2021</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-laptop-code certificate-icon"></i>
-                        <h3>Junior Front End Developer</h3>
-                        <p class="issuer">Shkolla Digjitale <br> learned the basics of Front End Development, HTML, CSS, JavaScript</p>
-                        <p class="date">2021</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-code-branch certificate-icon"></i>
-                        <h3>Front End Developer</h3>
-                        <p class="issuer">Shkolla Digjitale <br>  More in depth of Front End Development</p>
-                        <p class="date">2022</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-server certificate-icon"></i>
-                        <h3>Back End Developer</h3>
-                        <p class="issuer">Shkolla Digjitale <br> learned the basics of Back End Development, PHP, MySQL</p>
-                        <p class="date">2023</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-star certificate-icon"></i>
-                        <h3>Performance Certificate</h3>
-                        <p class="issuer">PARKS</p>
-                        <p class="date">2024</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-brain certificate-icon"></i>
-                        <h3>Mental Health Workshop, Certificate of Completion</h3>
-                        <p class="issuer">USA-Dept. of State, Kennedy Lugar (YES) Program, American Councils</p>
-                        <p class="date">2023</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-trophy certificate-icon"></i>
-                        <h3>Certificate of Participation</h3>
-                        <p class="issuer">Shpik, Bebras Challenge</p>
-                        <p class="date">2023</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-graduation-cap certificate-icon"></i>
-                        <h3>Certificate of Completion</h3>
-                        <p class="issuer">Bridge 2 Project, <br> USA-Prishtina, <br> President of RIT-Kosovo</p>
-                        <p class="date">2024</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-certificate certificate-icon"></i>
-                        <h3>Certificate of Achievement</h3>
-                        <p class="issuer">Flutura Academy, <br> Has attended and successtully completed the "Advanced Programming" Program</p>
-                        <p class="date">2024</p>
-                    </div>
-                    <div class="certificate-card">
-                        <i class="fas fa-trophy certificate-icon"></i>
-                        <h3>Certificate of Appreciation</h3>
-                        <p class="issuer">In recognition of dedication and outstanding academic achievement as a distinguished student during the 2024–2025 academic year at Flutura Academy.</p>
-                        <p class="date">2024</p>
-                    </div>
-                </div>
-
-                <div class="badge-container">
-                    <h3>Cisco Cybersecurity Badge</h3>
-                    <img
-                        src="introduction-to-cybersecurity.png"
-                        alt="Cisco Cybersecurity Badge"
-                        class="cisco-badge"
-                    />
-                </div>
-            </section>
-
-            <section id="projects" class="projects">
-                <h2>Projects</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="card-content">
-                            <h3>Project 1</h3>
-                            <p>
-                                Made website for a local business, called Fokus, which is a fabric distributor.
-                            </p>
-                            <a href="https://floriangota.github.io/Fokus" class="btn btn-primary" target="_blank">View Project</a>
-                            <!-- <a href="https://floriangota.github.io/Fokus-Kosova" class="btn btn-primary" target="_blank">View Old</a> -->
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="card-content">
-                            <h3>Project 2</h3>
-                            <p>
-                                Made a touristic website for the City of Ferizaj called "Ferizaj Tour". Worked on in Group.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="card-content">
-                            <h3>Project 3</h3>
-                            <p>
-                                Made a website for a local NGO, called "Hithi" which is a non-profit organization that makes caricatures, with known artists from around the world.
-                            </p>
-                            <a href="https://cartoonkosova.org/" class="btn btn-primary" target="_blank">View Project</a>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="card-content">
-                            <h3>Project 4</h3>
-                            <p>
-                                Webpage for rememberance of the fallen soldiers in the Republic of Kosovo in the city of Ferizaj
-                            </p>
-                            <a href="https://www.facebook.com/watch?v=1013123034332864" class="btn btn-primary" target="_blank">View Project Video</a>
-                        </div>
-                    </div>
-                <div class="project-card">
-                        <div class="card-content">
-                            <h3>Project 5</h3>
-                            <p>
-                               Made website for a local business, called "Forma Furniture", which is a Furniture/Interior Design Factory.
-                            </p>
-                            <a href="https://forma-furniture.vercel.app/" class="btn btn-primary" target="_blank">View Project</a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="working-on" class="working-on">
-                <h2>Currently Working On</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="card-content">
-                            <h3>Thinking of new ideas...</h3>
-                            <p>
-                                Interested in working together? Let's talk! Head to <a href="#contact">Contact</a> Section
-                            </p>
-                            <span class="status">In Progress</span>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer id="contact">
-            <div class="container">
-                <h2>Get In Touch</h2>
-                <p>Interested in working together? Let's talk!</p>
-                <a href="mailto:floriansiqanii@gmail.com" class="btn btn-light">Contact Me</a>
-            </div>
-        </footer>
+    <div class="marquee" aria-label="Tech stack">
+        <div class="marquee-track">
+            <span>TypeScript</span><i>✦</i><span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>Node.js</span><i>✦</i><span>Supabase</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Prisma</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>Framer Motion</span><i>✦</i><span>Vercel</span><i>✦</i><span>Linux · PM2</span><i>✦</i><span>Resend</span><i>✦</i><span>Claude Code</span><i>✦</i><span>Cursor</span><i>✦</i>
+            <span aria-hidden="true">TypeScript</span><i>✦</i><span aria-hidden="true">React</span><i>✦</i><span aria-hidden="true">Next.js</span><i>✦</i><span aria-hidden="true">Node.js</span><i>✦</i><span aria-hidden="true">Supabase</span><i>✦</i><span aria-hidden="true">PostgreSQL</span><i>✦</i><span aria-hidden="true">Prisma</span><i>✦</i><span aria-hidden="true">Tailwind CSS</span><i>✦</i><span aria-hidden="true">Framer Motion</span><i>✦</i><span aria-hidden="true">Vercel</span><i>✦</i><span aria-hidden="true">Linux · PM2</span><i>✦</i><span aria-hidden="true">Resend</span><i>✦</i><span aria-hidden="true">Claude Code</span><i>✦</i><span aria-hidden="true">Cursor</span><i>✦</i>
+        </div>
     </div>
-    <script>
-        // Typewriter effect
-        const texts = [
-            "Full Stack Web Developer",
-            "Graphic Designer",
-            "Cybersecurity Enthusiast"
-        ];
-        let textIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-        let typingDelay = 100;
-        let erasingDelay = 50;
-        let newTextDelay = 2000;
 
-        function typeWriter() {
-            const currentText = texts[textIndex];
-            const typedTextSpan = document.querySelector(".typed-text");
+    <main>
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="section-head reveal">
+                <span class="mono idx">01</span>
+                <h2>About <em class="serif-i">me</em></h2>
+            </div>
 
-            if (isDeleting) {
-                typedTextSpan.textContent = currentText.substring(0, charIndex - 1);
-                charIndex--;
-                typingDelay = erasingDelay;
-            } else {
-                typedTextSpan.textContent = currentText.substring(0, charIndex + 1);
-                charIndex++;
-                typingDelay = 100;
-            }
+            <div class="about-grid">
+                <div class="about-copy reveal">
+                    <p class="big">
+                        3+ years building and shipping web products, from a first sketch to software people pay for.
+                    </p>
+                    <p>
+                        I'm the technical lead and co-founder of <strong>PagaPRO</strong>, a multi-tenant payroll and HR platform,
+                        where I also shape product, sales and marketing. I co-founded <strong>NexVanta</strong>, a software
+                        development company building apps, and since 2023 I've delivered client projects end to end as a
+                        contractor: architecture, development, deployment, domains and DNS.
+                    </p>
+                    <p>
+                        I focus on secure, scalable business software: server-side tenant isolation, per-company subdomains and
+                        brand-group structures. I build with AI-assisted, spec-driven workflows (Claude Code, Cursor) to move fast
+                        without cutting quality.
+                    </p>
+                    <p>
+                        I study <strong>Computer Science &amp; Engineering at UBT</strong> (networks and telecommunications), have
+                        completed <strong>CCNA 1</strong>, and cybersecurity is my next step. Fluent in English and Albanian.
+                    </p>
+                </div>
 
-            if (!isDeleting && charIndex === currentText.length) {
-                isDeleting = true;
-                typingDelay = newTextDelay;
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                textIndex = (textIndex + 1) % texts.length;
-                typingDelay = 500;
-            }
+                <div class="terminal reveal" aria-label="Quick facts">
+                    <div class="terminal-bar"><span></span><span></span><span></span><em class="mono">~/florian — zsh</em></div>
+                    <pre class="mono"><code><span class="t-prompt">$</span> whoami
+florian siqani — full stack developer
 
-            setTimeout(typeWriter, typingDelay);
-        }
+<span class="t-prompt">$</span> cat stack.json
+{
+  <span class="t-key">"frontend"</span>: [<span class="t-str">"React"</span>, <span class="t-str">"Next.js"</span>, <span class="t-str">"Tailwind"</span>],
+  <span class="t-key">"backend"</span>:  [<span class="t-str">"Node.js"</span>, <span class="t-str">"Supabase"</span>, <span class="t-str">"PostgreSQL"</span>],
+  <span class="t-key">"ship"</span>:     [<span class="t-str">"Vercel"</span>, <span class="t-str">"Linux"</span>, <span class="t-str">"PM2"</span>],
+  <span class="t-key">"ai"</span>:       [<span class="t-str">"Claude Code"</span>, <span class="t-str">"Cursor"</span>]
+}
 
-        // Mobile menu functionality
-        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-        const navLinks = document.querySelector('.nav-links');
-        const navLinksItems = document.querySelectorAll('.nav-links a');
+<span class="t-prompt">$</span> ping next-role
+<span class="t-ok">reply from florian: open to remote work ✓</span><span class="caret">▌</span></code></pre>
+                </div>
+            </div>
 
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenuBtn.classList.toggle('active');
-            navLinks.classList.toggle('active');
-            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
-        });
+            <dl class="stats">
+                <div class="stat reveal"><dt class="mono">Experience</dt><dd><span class="count" data-to="3">0</span>+ yrs</dd></div>
+                <div class="stat reveal"><dt class="mono">Companies co-founded</dt><dd><span class="count" data-to="2">0</span></dd></div>
+                <div class="stat reveal"><dt class="mono">Sites shipped for clients</dt><dd><span class="count" data-to="5">0</span>+</dd></div>
+                <div class="stat reveal"><dt class="mono">Certificates</dt><dd><span class="count" data-to="16">0</span></dd></div>
+            </dl>
+        </section>
 
-        // Close mobile menu when clicking a link
-        navLinksItems.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenuBtn.classList.remove('active');
-                navLinks.classList.remove('active');
-                document.body.style.overflow = '';
-            });
-        });
+        <!-- VENTURES -->
+        <section class="section" id="ventures">
+            <div class="section-head reveal">
+                <span class="mono idx">02</span>
+                <h2>What I'm <em class="serif-i">building</em></h2>
+            </div>
 
-        // Close mobile menu when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!mobileMenuBtn.contains(e.target) && 
-                !navLinks.contains(e.target) && 
-                navLinks.classList.contains('active')) {
-                mobileMenuBtn.classList.remove('active');
-                navLinks.classList.remove('active');
-                document.body.style.overflow = '';
-            }
-        });
+            <div class="bento">
+                <article class="card card-feature reveal">
+                    <div class="card-top">
+                        <span class="chip mono">Co-founder · Technical lead</span>
+                        <a href="https://pagapro.vercel.app" target="_blank" rel="noopener" class="arrow" aria-label="Open PagaPRO">↗</a>
+                    </div>
+                    <h3>PagaPRO</h3>
+                    <p>A multi-tenant payroll &amp; HR SaaS. I lead the technical side end to end and shape product, sales and marketing.</p>
+                    <ul class="tags mono">
+                        <li>Tenant isolation</li><li>Per-company subdomains</li><li>Brand groups</li><li>Next.js</li><li>Prisma</li><li>PostgreSQL</li>
+                    </ul>
+                    <div class="tenant-viz" aria-hidden="true">
+                        <span class="mono">acme.pagapro</span><span class="mono">nova.pagapro</span><span class="mono">kosova.pagapro</span>
+                    </div>
+                </article>
 
-        // Smooth scroll for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                const navbarHeight = document.querySelector('.navbar').offsetHeight;
-                const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
-                
-                window.scrollTo({
-                    top: targetPosition,
-                    behavior: 'smooth'
-                });
-            });
-        });
+                <article class="card reveal">
+                    <div class="card-top">
+                        <span class="chip mono">Co-founder · Full stack</span>
+                    </div>
+                    <h3>NexVanta</h3>
+                    <p>A software development company building apps for clients: from scoping and architecture to launch.</p>
+                    <ul class="tags mono"><li>Product builds</li><li>Web apps</li><li>Delivery</li></ul>
+                </article>
 
-        // Start the typewriter effect
-        window.onload = typeWriter;
-    </script>
+                <article class="card card-dark reveal">
+                    <div class="card-top">
+                        <span class="chip mono">Since 2023</span>
+                    </div>
+                    <h3>Independent contractor</h3>
+                    <p>Client projects delivered end to end: architecture, development, deployment, domain and DNS setup.</p>
+                    <ul class="tags mono"><li>Architecture</li><li>Deployment</li><li>DNS</li></ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- WORK -->
+        <section class="section" id="work">
+            <div class="section-head reveal">
+                <span class="mono idx">03</span>
+                <h2>Selected <em class="serif-i">work</em></h2>
+            </div>
+
+            <ol class="work-list">
+                <li class="work-item reveal">
+                    <a href="https://forma-furniture.vercel.app/" target="_blank" rel="noopener">
+                        <span class="mono w-idx">/01</span>
+                        <span class="w-title">Forma Furniture</span>
+                        <span class="w-desc">Website for a furniture &amp; interior design factory.</span>
+                        <span class="mono w-tag">Client · Web</span>
+                        <span class="w-arrow">↗</span>
+                    </a>
+                </li>
+                <li class="work-item reveal">
+                    <a href="https://floriangota.github.io/Fokus" target="_blank" rel="noopener">
+                        <span class="mono w-idx">/02</span>
+                        <span class="w-title">Fokus</span>
+                        <span class="w-desc">Website and redesign for a fabric distributor.</span>
+                        <span class="mono w-tag">Client · Redesign</span>
+                        <span class="w-arrow">↗</span>
+                    </a>
+                </li>
+                <li class="work-item reveal">
+                    <a href="https://cartoonkosova.org/" target="_blank" rel="noopener">
+                        <span class="mono w-idx">/03</span>
+                        <span class="w-title">Hithi — Cartoon Kosova</span>
+                        <span class="w-desc">Site for an NGO publishing caricatures by artists from around the world.</span>
+                        <span class="mono w-tag">NGO · Web</span>
+                        <span class="w-arrow">↗</span>
+                    </a>
+                </li>
+                <li class="work-item reveal">
+                    <a href="https://www.facebook.com/watch?v=1013123034332864" target="_blank" rel="noopener">
+                        <span class="mono w-idx">/04</span>
+                        <span class="w-title">Ferizaj Memorial</span>
+                        <span class="w-desc">Remembrance page for the fallen soldiers of Kosovo from Ferizaj.</span>
+                        <span class="mono w-tag">Civic · Video</span>
+                        <span class="w-arrow">↗</span>
+                    </a>
+                </li>
+                <li class="work-item reveal">
+                    <div class="no-link">
+                        <span class="mono w-idx">/05</span>
+                        <span class="w-title">Ferizaj Tour</span>
+                        <span class="w-desc">Tourism website for the city of Ferizaj, built as a team.</span>
+                        <span class="mono w-tag">Team · Tourism</span>
+                        <span class="w-arrow muted">·</span>
+                    </div>
+                </li>
+                <li class="work-item reveal">
+                    <a href="https://www.instagram.com/beautyfromswiss/" target="_blank" rel="noopener">
+                        <span class="mono w-idx">/06</span>
+                        <span class="w-title">BeautyFromSwiss</span>
+                        <span class="w-desc">Visual design and branding for the brand's Instagram.</span>
+                        <span class="mono w-tag">Design · Social</span>
+                        <span class="w-arrow">↗</span>
+                    </a>
+                </li>
+            </ol>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section class="section" id="certs">
+            <div class="section-head reveal">
+                <span class="mono idx">04</span>
+                <h2>Certifications &amp; <em class="serif-i">recognition</em></h2>
+            </div>
+
+            <div class="badges">
+                <div class="badge-card reveal">
+                    <span class="chip mono">Verified on Credly · Apr 2026</span>
+                    <h3>CCNA: Introduction to Networks</h3>
+                    <p>Cisco · IP addressing, Ethernet, switching and routing, connecting end devices to local and remote resources.</p>
+                    <div class="credly">
+                        <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8a22ac13-3387-4e5d-8095-0eb614bef27e" data-share-badge-host="https://www.credly.com"></div>
+                    </div>
+                    <a class="link mono" href="https://www.credly.com/badges/8a22ac13-3387-4e5d-8095-0eb614bef27e" target="_blank" rel="noopener">Verify badge ↗</a>
+                </div>
+                <div class="badge-card reveal">
+                    <span class="chip mono">Cisco Networking Academy · 2025</span>
+                    <h3>Introduction to Cybersecurity</h3>
+                    <p>Cisco · Foundations of cybersecurity: threats, attacks, and how to protect data and networks.</p>
+                    <div class="badge-img"><img src="introduction-to-cybersecurity.png" alt="Cisco Introduction to Cybersecurity badge" loading="lazy"></div>
+                </div>
+            </div>
+
+            <div class="cert-table reveal" role="table" aria-label="All certifications">
+                <div class="cert-row head mono" role="row"><span role="columnheader">Year</span><span role="columnheader">Certificate</span><span role="columnheader">Issuer</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2026</span><span role="cell">CCNA: Introduction to Networks</span><span role="cell">Cisco</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2025</span><span role="cell">Introduction to Cybersecurity</span><span role="cell">Cisco Networking Academy</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2024</span><span role="cell">Advanced Programming — Certificate of Achievement</span><span role="cell">Flutura Academy</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2024</span><span role="cell">Certificate of Appreciation — Distinguished Student 2024–25</span><span role="cell">Flutura Academy</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2024</span><span role="cell">Bridge 2 Project — Certificate of Completion</span><span role="cell">RIT Kosovo · USA-Prishtina</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2024</span><span role="cell">Performance Certificate</span><span role="cell">PARKS</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2023</span><span role="cell">Back End Developer (PHP, MySQL)</span><span role="cell">Shkolla Digjitale</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2023</span><span role="cell">Bebras Challenge — Certificate of Participation</span><span role="cell">Shpik</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2023</span><span role="cell">Mental Health Workshop — Certificate of Completion</span><span role="cell">U.S. Dept. of State, Kennedy-Lugar YES Program</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2023</span><span role="cell">Mirënjohje — school yearly magazine</span><span role="cell">SHFMU "Jeronim De Rada"</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2022</span><span role="cell">Front End Developer</span><span role="cell">Shkolla Digjitale</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2022</span><span role="cell">Mirënjohje — school quiz &amp; yearly magazine</span><span role="cell">SHFMU "Jeronim De Rada"</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2021</span><span role="cell">Junior Front End Developer (HTML, CSS, JavaScript)</span><span role="cell">Shkolla Digjitale</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2021</span><span role="cell">Junior App Developer</span><span role="cell">Shkolla Digjitale</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2021</span><span role="cell">Online Streaming (OBS)</span><span role="cell">Shkolla Digjitale</span></div>
+                <div class="cert-row" role="row"><span class="mono" role="cell">2019</span><span role="cell">Programer Junior</span><span role="cell">Shkolla Digjitale</span></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- CONTACT -->
+    <footer class="contact" id="contact">
+        <p class="mono eyebrow reveal">05 — Contact</p>
+        <h2 class="contact-title reveal">Have a product to <em class="serif-i accent">build</em>?</h2>
+        <a href="mailto:floriansiqanii@gmail.com" class="contact-mail reveal">floriansiqanii@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-links mono reveal">
+            <a href="https://www.linkedin.com/in/florian-siqani-68760920a/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/floriangota" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.credly.com/badges/8a22ac13-3387-4e5d-8095-0eb614bef27e" target="_blank" rel="noopener">Credly</a>
+        </div>
+        <div class="footer-bar mono">
+            <span>© <span id="year">2026</span> Florian Siqani</span>
+            <span>Designed &amp; built in Kosovo</span>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
 </body>
 </html>
